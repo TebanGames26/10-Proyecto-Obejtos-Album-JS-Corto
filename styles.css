@@ -1,0 +1,98 @@
+/* ====== Estilos generales ====== */
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #330000, #990000, #ffcc00, #228B22);
+    background-size: 400% 400%;
+    animation: fondoAnimado 15s ease infinite;
+    color: white;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* ==== Animación para un fondo dinámico ==== */
+@keyframes fondoAnimado {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+/* ====== Encabezado ====== */
+header {
+    background-color: rgba(0,0,0,0.7);
+    padding: 20px;
+}
+header h1 {
+    font-size: 2.5rem;
+    margin: 0;
+    text-shadow: 2px 2px 5px #000;
+}
+
+/* ====== Contenedor principal ====== */
+.container {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* ====== Card ====== */
+.card {
+    background-color: rgba(255,255,255,0.9);
+    color: black;
+    border-radius: 12px;
+    padding: 20px;
+    width: 400px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    text-align: center;
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* ====== Botones ====== */
+.botones {
+    margin: 15px 0;
+}
+.botones button {
+    background-color: #990000;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.botones button:hover {
+    background-color: #ff6600;
+}
+
+/* ====== Listas ====== */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+ul li {
+    color: green;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/*====== Tamaños de imágenes de CD'S ======*/
+.cd-image {
+    width: 200px;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+/*====== Diseños para ambos CDS: ======*/
+#listaCD1, #listaCD2 {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
