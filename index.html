@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum Finisterra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1 id="titulo">Álbum: Finisterra</h1>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <img src="" alt="Carátula del álbum" id="caratula">
+
+            <h2>Banda:</h2>
+            <span id="banda"></span>
+            <h2>Álbum:</h2>
+            <span id="nombre"></span>
+            <h2>Fecha de Publicación:</h2>
+            <span id="aniopub"></span>
+            <h2>Género:</h2>
+            <span id="genero"></span>
+
+            <div class="botones">
+                <button onclick="mostrarCD1()">Mostrar Canciones CD1</button>
+                <button onclick="mostrarCD2()">Mostrar Canciones CD2</button>
+                <button onclick="cambiarColorTitulo()">Cambiar Color de Títulos</button>
+            </div>
+
+            <h3>Lista CD1:</h3>
+            <div id="contenedorCD1" style="display: none;">
+            <img id="imagenCD1" src="finisterra_cd1.jpg" alt="CD1" class="cd-image">
+            <ul id="listaCD1"></ul>
+            </div>
+
+            <h3>Lista CD2:</h3>
+            <div id="contenedorCD2" style="display: none;">
+            <img id="imagenCD2" src="finisterra_cd2.jpg" alt="CD2" class="cd-image">
+            <ul id="listaCD2"></ul>
+            </div>
+
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
